@@ -1,2 +1,54 @@
 # Shop
 a web aplication with django
+
+فروشگاه اینترنتی با Django
+یک فروشگاه اینترنتی کامل مبتنی بر Django و PostgreSQL با امکانات سبد خرید، سفارش، پرداخت، مدیریت موجودی، کد تخفیف، و REST API. هدف این ریپو شروع سریع از صفر تا استقرار در سرور است.
+
+اگر قصد دارید اسم پروژه را عوض کنید، در همه فایل‌ها از myshop به نام دلخواهتان تغییر دهید.
+
+امکانات
+احراز هویت کاربران (ثبت‌نام/ورود/بازیابی رمز)
+
+پروفایل کاربر و آدرس‌ها
+
+کاتالوگ محصولات (دسته‌بندی، ویژگی‌ها، تصاویر، تگ‌ها)
+
+سبد خرید (کاربران لاگین‌شده و مهمان)
+
+سفارش و پرداخت (پلاگینی/قابل‌تعویض)
+
+کد تخفیف و کوپن‌ها
+
+مدیریت موجودی و وضعیت سفارش
+
+پنل ادمین سفارشی‌شده
+
+جستجو و فیلتر (PostgreSQL Trigram/Full-Text)
+
+API عمومی (Django REST Framework)
+
+چندزبانه (i18n) و RTL-Friendly
+
+گزارش‌گیری پایه و وب‌هوک پرداخت
+
+آماده برای Celery/Redis (پردازش غیربلاکینگ ایمیل/فاکتور)
+
+Dockerfile و Compose برای توسعه/دیپلوی سریع
+
+تکنولوژی‌ها
+Backend: Django 5, Django REST Framework
+
+DB: PostgreSQL 14+
+
+Cache/Queue (اختیاری): Redis + Celery
+
+Auth: Django Allauth (اختیاری) یا auth پیش‌فرض
+
+Search: PostgreSQL Full-Text/Trigram
+
+Payments: درگاه قابل‌تعویض (نمونه: Zarinpal/IDPay/Stripe Sandbox)
+
+Infra: Docker, Gunicorn, Nginx
+
+کیفیت کد: Black, isort, Ruff, Pre-commit, Pytest
+
